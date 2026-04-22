@@ -263,7 +263,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['title']) && isset($_P
                 <a href="?lang=ja" class="<?php echo $lang === 'ja' ? 'active' : ''; ?>">JA</a>
             </div>
             <div class="header-links">
-                <a href="https://github.com" target="_blank" class="header-link"><?php echo htmlspecialchars($translations['source_code']); ?></a>
+                <a href="https://github.com/multura/metagraph/" target="_blank" class="header-link"><?php echo htmlspecialchars($translations['source_code']); ?></a>
             </div>
             <h1><?php echo htmlspecialchars($translations['header']); ?> <span class="beta">β</span></h1>
         </header>
